@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drag-Drop</title>
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body class="bg-gray-300 p-10 font-mono">
+    <div class="input-container flex gap-2">
+      <input
+        class="bg-white p-2 rounded-md"
+        type="text"
+        placeholder="Enter your todo"
+      />
+      <button
+        class="bg-black text-white p-2 rounded-lg hover:bg-gray-900 transition-colors transform duration-200 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
+      >
+        Add it
+      </button>
+    </div>
+
+    <div class="container mt-5 mb-5">
+      <h1 class="text-left sm:text-center font-bold text-lg sm:text-2xl">
+        Simple Kanban Board
+      </h1>
+
+      <div
+        class="board flex flex-col sm:flex-row justify-around items-start w-full max-w-[1200px] gap-4 mt-5"
+      >
+        <div class="list" id="list1">
+          <h2>To Do</h2>
+          <div class="card" draggable="true" id="card1">Wash Dishes</div>
+          <div class="card" draggable="true" id="card2">Buy Groceries</div>
+        </div>
+
+        <!-- LIST 2 -->
+        <div class="list" id="list2">
+          <h2>In Progress</h2>
+          <div class="card" draggable="true" id="card3">Learn to code</div>
+        </div>
+
+        <!-- LIST 3 -->
+        <div class="list" id="list3">
+          <h2>Done</h2>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
